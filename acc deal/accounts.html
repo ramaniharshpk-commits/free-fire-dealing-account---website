@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Accounts - Salam Dealing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #0f0f0f, #1c1c1c);
+            color: white;
+        }
+
+        header {
+            background: #ff4d00;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: black;
+        }
+
+        .accounts-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .accounts-section h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #ff4d00;
+        }
+
+        .account-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .account-card {
+            background: #222;
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255, 77, 0, 0.4);
+            transition: 0.3s;
+        }
+
+        .account-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px rgba(255, 77, 0, 0.7);
+        }
+
+        .account-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .features {
+            font-size: 14px;
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+
+        .price {
+            font-size: 20px;
+            color: #ff4d00;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background: #ff4d00;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            color: #ff4d00;
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            border-top: 2px solid #ff4d00;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Salam Dealing</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="accounts-section">
+        <h2>Available Free Fire Accounts</h2>
+
+        <div class="account-container">
+
+            <div class="account-card">
+                <h3>Level 75 Pro ID</h3>
+                <div class="features">
+                    ✔ Elite Pass<br>
+                    ✔ Rare Bundles<br>
+                    ✔ Legendary Gun Skins
+                </div>
+                <div class="price">PKR 20,000</div>
+                <button class="btn">Buy Now</button>
+            </div>
+
+            <div class="account-card">
+                <h3>Level 65 Premium ID</h3>
+                <div class="features">
+                    ✔ Exclusive Emotes<br>
+                    ✔ Rare Skins <br>
+                    ✔ Legendary Gun Skins
+                </div>
+                <div class="price">PKR 10,000</div>
+                <button class="btn">Buy Now</button>
+            </div>
+
+            <div class="account-card">
+                <h3>Level 55 Advanced ID</h3>
+                <div class="features">
+                    ✔ Elite Pass<br>
+                    ✔ Gun Skins
+                </div>
+                <div class="price">PKR 7,000</div>
+                <button class="btn">Buy Now</button>
+            </div>
+
+            <div class="account-card">
+                <h3>Level 45 Starter ID</h3>
+                <div class="features">
+                    ✔ Basic Skins<br>
+                    ✔ Fast Delivery
+                </div>
+                <div class="price">PKR 5,000</div>
+                <button class="btn">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Salam Dealing | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
